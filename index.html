@@ -81,8 +81,6 @@ h1, h2 { font-family: var(--cute); font-weight: 400; }
 .hero h1 { display: inline-block; position: relative; font-size: clamp(1.65rem, 4vw, 3.15rem); line-height: 1.13; color: var(--ink); }
 .hero h1::after { content: ""; position: absolute; inset: auto -4px 0; height: .23em; z-index: -1; border-radius: 62% 42% 53% 39%; background: #e6ab864d; transform: rotate(-1.5deg); }
 .hero p { margin-top: 9px; color: var(--muted); }
-.hero .topic { color: var(--red-dark); font-family: var(--cute); }
-.hero .topic + p { margin-top: 3px; }
 .hero-doodles { position: absolute; inset-block: 0; width: 26%; max-width: 345px; color: #995943; pointer-events: none; }
 .hero-doodles-left { left: 3%; }
 .hero-doodles-right { right: 3%; }
@@ -246,7 +244,6 @@ dialog label { display: block; margin-top: 8px; }
       </div>
       <div class="hero-copy">
         <h1 id="page-title">热点监控平台</h1>
-        <p class="topic">话题 · 大冰的小屋</p>
         <p>抖音与快手双平台直播监控 · 录像与弹幕时间同步</p>
       </div>
       <div class="hero-doodles hero-doodles-right" aria-hidden="true">
