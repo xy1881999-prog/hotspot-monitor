@@ -1,4 +1,4 @@
-# 热点监控平台
+# 直播监控平台
 
 [打开公开主页](https://xy1881999-prog.github.io/hotspot-monitor/)
 
